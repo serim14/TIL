@@ -57,3 +57,12 @@ git log
 
  git commit -m "git.md 파일 추가 - git 기초 필기"
 따옴표 안에는 string 문장으로 묶어주고 명령어가 아님
+
+git log --oneline
+gitlog --oneline --graph
+
+하위 디렉토리에서 파일을 관리하지 않도록 주의
+
+서브모듈 -> 하나의 큰 프로젝트 안에 여러개의 작은 프로젝트 관리할 때
+하위디렉토리 사용해서 git 관리
+전체를 총괄하는건 부모 디렉토리
