@@ -31,3 +31,29 @@ Git의 3가지 영역
 버전준비 - 버전찍어
 
 Git의 동작
+
+Staging Area의 파일은 실제로 숨김파일 어딘가에 저장되어 있음 -> 가상의 공간이 아님
+
+global -> 전역설정
+-> 자리 바꿀 때 마다 지워주고 가야함
+git config --global user.email "serim38@gmail.com"
+ git config --global user.name "Serim"
+code ~/.gitconfig
+
+
+
+i, a, -> 수정모드
+커밋 -> 버전을 남긴다(무엇을 수정햇는지 설명)
+insert
+esc
+:wq -> 그냥 저장하고 나갈거야
+wd - sa-repo
+
+git init
+git add
+git commit
+git log
+-> 모든거 status로 확인
+
+ git commit -m "git.md 파일 추가 - git 기초 필기"
+따옴표 안에는 string 문장으로 묶어주고 명령어가 아님
